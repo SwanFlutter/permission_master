@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:permission_master/permission_master_platform_interface.dart';
 
 /// A bridge class to interact with the native storage methods using Pigeon.
