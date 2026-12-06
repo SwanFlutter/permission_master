@@ -1,0 +1,48 @@
+name: permission_master
+description: "**Permission Master** is a **Flutter** plugin for managing and requesting permissions on **All Platform**."
+version: 1.0.0
+homepage: "https://github.com/SwanFlutter/permission_master"
+repository: "https://github.com/SwanFlutter/permission_master"
+issue_tracker: "https://github.com/SwanFlutter/permission_master/issues"
+
+environment:
+  sdk: ^3.14.0
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  material_ui: ^1.12.0
+  meta: ^1.19.0
+  plugin_platform_interface: ^2.1.8
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  pigeon: ^29.0.1
+  
+
+flutter:
+  
+  plugin:
+    platforms:
+      android:
+        package: com.example.permission_master
+        pluginClass: PermissionMasterPlugin
+      ios:
+        pluginClass: PermissionMasterPlugin
+      linux:
+        pluginClass: PermissionMasterPlugin
+      macos:
+        pluginClass: PermissionMasterPlugin
+      windows:
+        pluginClass: PermissionMasterPluginCApi
+      web:
+        pluginClass: PermissionMasterWeb
+        fileName: permission_master_web.dart
+
+ 
